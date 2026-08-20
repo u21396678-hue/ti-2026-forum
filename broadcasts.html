@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Трансляции - The Internationale 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="fixed-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">TI 2026</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="news.html" class="nav-link">Главное</a>
+            <a href="group-stage.html" class="nav-link">Группы</a>
+            <a href="main-event.html" class="nav-link">Плей-офф</a>
+            <a href="broadcasts.html" class="nav-link active">Трансляции</a>
+        </div>
+    </div>
+</nav>
+
+    <div class="ti-header">
+        <h1>ТРАНСЛЯЦИИ</h1>
+        <div class="stars">★ ★ ★ ★ ★</div>
+    </div>
+
+    <div class="welcome-text">
+        <p>Смотри матчи The INT2026 в прямом эфире</p>
+    </div>
+
+    <!-- ПЕРЕКЛЮЧАТЕЛЬ ТРАНСЛЯЦИЙ -->
+    <div class="stream-selector">
+        <button class="stream-btn active" onclick="switchStream('russian')">
+            <span class="flag">🇷🇺</span>
+            <span class="btn-text">Русская трансляция</span>
+        </button>
+        <button class="stream-btn" onclick="switchStream('english')">
+            <span class="flag">🇬🇧</span>
+            <span class="btn-text">English Stream</span>
+        </button>
+    </div>
+
+    <!-- ВИДЕОПЛЕЕР -->
+    <div class="video-container">
+        <div class="live-badge">
+            <span class="live-dot"></span>
+            <span>LIVE</span>
+        </div>
+        <div id="video-wrapper">
+            <iframe
+                id="twitch-embed"
+                src="https://player.twitch.tv/?channel=dota2ti_ru&parent=ti-2026-forum.netlify.app&autoplay=false"
+                height="100%"
+                width="100%"
+                allowfullscreen
+                frameborder="0"
+                scrolling="no"
+            ></iframe>
+        </div>
+    </div>
+
+    <!-- ИНФОРМАЦИЯ О ТЕКУЩЕЙ ТРАНСЛЯЦИИ -->
+    <div class="stream-info">
+        <h3 id="stream-title">🇺 Русскоязычная трансляция</h3>
+        <p id="stream-desc">Официальная русская трансляция The International 2026 от Dota 2</p>
+    </div>
+
+    <h2> Расписание</h2>
+    <ul>
+        <li>🕐 Начало матчей: 10:00 UTC</li>
+        <li>🕐 Гранд-финал: 23 августа, 14:00 UTC</li>
+    </ul>
+
+    <h2>📺 Другие платформы</h2>
+    <ul>
+        <li><a href="https://vk.com/dota2" target="_blank" class="link-inside"> VK (русский)</a></li>
+        <li><a href="https://youtube.com/dota2" target="_blank" class="link-inside"> YouTube (английский)</a></li>
+    </ul>
+
+    <div class="location">
+        <a href="index.html" class="back-link">← Вернуться на главную</a>
+    </div>
+
+    <script>
+        function switchStream(lang) {
+            const iframe = document.getElementById('twitch-embed');
+            const title = document.getElementById('stream-title');
+            const desc = document.getElementById('stream-desc');
+            const buttons = document.querySelectorAll('.stream-btn');
+            
+            // Убираем active со всех кнопок
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            if (lang === 'russian') {
+                iframe.src = 'https://player.twitch.tv/?channel=dota2ti_ru&parent=ti-2026-forum.netlify.app&autoplay=false';
+                title.textContent = '🇷🇺 Русскоязычная трансляция';
+                desc.textContent = 'Официальная русская трансляция The International 2026 от Dota 2';
+                buttons[0].classList.add('active');
+            } else {
+                iframe.src = 'https://player.twitch.tv/?channel=dota2ti&parent=ti-2026-forum.netlify.app&autoplay=false';
+                title.textContent = '🇬🇧 English Stream';
+                desc.textContent = 'Official English broadcast of The International 2026';
+                buttons[1].classList.add('active');
+            }
+        }
+    </script>
+
+
+</body>
+</html>

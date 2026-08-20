@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>The Internationale 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fixed-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">TI 2026</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">Главная</a>
+            <a href="news.html" class="nav-link">Главное</a>
+            <a href="group-stage.html" class="nav-link">Группы</a>
+            <a href="main-event.html" class="nav-link">Плей-офф</a>
+            <a href="broadcasts.html" class="nav-link">Трансляции</a>
+        </div>
+    </div>
+</nav>
+
+    
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">THE INTERNATIONALE 2026</h1>
+            <div class="hero-stars">★ ★ ★ ★ ★</div>
+            <p class="hero-subtitle">SHANGHAI • AUG 20-23</p>
+            <a href="broadcasts.html" class="hero-button">
+                <span>📺</span> Смотреть трансляцию
+            </a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-container">
+        <div class="welcome-text">
+            <p>Добро пожаловать! Здесь собраны все данные по The INT2026.</p>
+        </div>
+
+        <h2>Разделы турнира:</h2>
+<div class="sections-grid">
+    <a href="news.html" class="section-card">
+        <div class="card-icon"></div>
+        <h3 class="card-title">Главное</h3>
+        <p class="card-desc">Новости, сетка, составы и мета-тренды турнира</p>
+    </a>
+    
+    <a href="group-stage.html" class="section-card">
+        <div class="card-icon">📊</div>
+        <h3 class="card-title">Групповой этап</h3>
+        <p class="card-desc">Турнирная таблица и результаты всех матчей</p>
+    </a>
+    
+    <a href="main-event.html" class="section-card">
+        <div class="card-icon">🏆</div>
+        <h3 class="card-title">Плей-офф</h3>
+        <p class="card-desc">Турнирная сетка основного этапа</p>
+    </a>
+    
+    <a href="broadcasts.html" class="section-card">
+        <div class="card-icon">📺</div>
+        <h3 class="card-title">Трансляции</h3>
+        <p class="card-desc">Смотри матчи в прямом эфире</p>
+    </a>
+</div>
+
+        <div class="location">
+            <p> SHANGHAI • AUG 20-23</p>
+        </div>
+    </div>
+    <!-- ТАЙМЕР ОБРАТНОГО ОТСЧЁТА (В КОНЦЕ СТРАНИЦЫ) -->
+    <div class="countdown-section">
+        <h2 class="countdown-title">ДО ГРАНД-ФИНАЛА</h2>
+        <div class="countdown-timer" id="countdown">
+            <div class="countdown-block">
+                <span class="countdown-number" id="days">00</span>
+                <span class="countdown-label">ДНЕЙ</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-block">
+                <span class="countdown-number" id="hours">00</span>
+                <span class="countdown-label">ЧАСОВ</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-block">
+                <span class="countdown-number" id="minutes">00</span>
+                <span class="countdown-label">МИНУТ</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-block">
+                <span class="countdown-number" id="seconds">00</span>
+                <span class="countdown-label">СЕКУНД</span>
+            </div>
+        </div>
+        <p class="countdown-date">23 АВГ 2026 • 14:00 UTC • SHANGHAI</p>
+    </div>
+
+    <script>
+        // Дата гранд-финала: 23 августа 2026, 14:00 UTC
+        const finalDate = new Date('2026-08-23T14:00:00Z').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = finalDate - now;
+
+            if (distance < 0) {
+                document.getElementById('countdown').innerHTML = 
+                    '<div class="countdown-finished">ТУРНИР ЗАВЕРШЁН</div>';
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Групповой этап - The Internationale 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ФИКСИРОВАННОЕ МЕНЮ -->
+    <nav class="fixed-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">TI 2026</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="news.html" class="nav-link">Главное</a>
+                <a href="group-stage.html" class="nav-link active">Группы</a>
+                <a href="main-event.html" class="nav-link">Плей-офф</a>
+                <a href="broadcasts.html" class="nav-link">Трансляции</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="ti-header">
+        <h1>ГРУППОВОЙ ЭТАП</h1>
+        <div class="stars">★ ★ ★ ★ ★</div>
+    </div>
+
+    <div class="welcome-text">
+        <p>Результаты и статистика группового этапа The INT2026</p>
+    </div>
+
+    <h2>Турнирная таблица</h2>
+    
+    <div class="table-wrapper">
+        <table class="standings-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Команда</th>
+                    <th>M</th>
+                    <th>В</th>
+                    <th>П</th>
+                    <th>Раунды</th>
+                    <th>Раунд 1</th>
+                    <th>Раунд 2</th>
+                    <th>Раунд 3</th>
+                    <th>Раунд 4</th>
+                    <th>Раунд 5</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="team-name">PARIVISION</td>
+                    <td>4</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>8 - 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('pari-resi')">Resi<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('pari-flns')">Falcons<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('pari-bbt')">BBT<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('pari-ts')">Spirit<br>2 : 0</td>
+                    <td class="empty">—</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="team-name">Nigma</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>8 - 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('nigma-iw')">Iron Wing<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('nigma-og')">OG<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('nigma-lgd')">LGD<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('nigma-vg')">VG<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('nigma-ts')">Spirit<br>2 : 0</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td class="team-name">Liquid</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>1</td>
+                    <td>9 - 5</td>
+                    <td class="match-cell win" onclick="openMatchModal('liquid-vg')">VG<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('liquid-yand')">Yandex<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('liquid-ts')">Spirit<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('liquid-iw')">Iron Wing<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('liquid-aur')">Aurora<br>2 : 1</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td class="team-name">Iron Wing</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>8 - 6</td>
+                    <td class="match-cell win" onclick="openMatchModal('iw-ng')">Nigma<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('iw-bbt')">BBT<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('iw-flns')">Falcons<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('iw-tl')">Liquid<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('iw-yand')">Yandex<br>2 : 1</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td class="team-name">Aurora</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>7 - 5</td>
+                    <td class="match-cell win" onclick="openMatchModal('aur-gl')">GamerLegion<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('aur-ts')">Spirit<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('aur-yand')">Yandex<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('aur-bbt')">BBT<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('aur-tl')">Liquid<br>1 : 2</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td class="team-name">Falcons</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>8 - 7</td>
+                    <td class="match-cell win" onclick="openMatchModal('falc-lgd')">LGD<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('falc-pari')">PARIVISION<br>1 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('falc-iw')">Iron Wing<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('falc-gl')">GamerLegion<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('falc-bbt')">BBT<br>2 : 1</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td class="team-name">LGD</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>7 - 6</td>
+                    <td class="match-cell loss" onclick="openMatchModal('lgd-flns')">Falcons<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('lgd-resi')">Resilience<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('lgd-ng')">Nigma<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('lgd-xtrm')">Xtreme<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('lgd-vg')">VG<br>2 : 0</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td class="team-name">Spirit</td>
+                    <td>5</td>
+                    <td>3</td>
+                    <td>2</td>
+                    <td>6 - 5</td>
+                    <td class="match-cell win" onclick="openMatchModal('spirit-xtrm')">Xtreme<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('spirit-aur')">Aurora<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('spirit-tl')">Liquid<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('spirit-pari')">PARIVISION<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('spirit-ng')">Nigma<br>0 : 2</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td class="team-name">Resilience</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>7 - 6</td>
+                    <td class="match-cell loss" onclick="openMatchModal('resi-pari')">PARIVISION<br>1 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('resi-lgd')">LGD<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('resi-og')">OG<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('resi-yand')">Yandex<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('resi-xtrm')">Xtreme<br>2 : 0</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td class="team-name">GamerLegion</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>6 - 6</td>
+                    <td class="match-cell loss" onclick="openMatchModal('gl-aur')">Aurora<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('gl-xtrm')">Xtreme<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('gl-vg')">VG<br>1 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('gl-flns')">Falcons<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('gl-og')">OG<br>2 : 0</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td class="team-name">Yandex</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>7 - 7</td>
+                    <td class="match-cell win" onclick="openMatchModal('yand-l1ga')">L1ga<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('yand-tl')">Liquid<br>1 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('yand-aur')">Aurora<br>1 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('yand-resi')">Resilience<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('yand-iw')">Iron Wing<br>1 : 2</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td class="team-name">BETBOOM</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>5 - 7</td>
+                    <td class="match-cell win" onclick="openMatchModal('bbt-og')">OG<br>2 : 0</td>
+                    <td class="match-cell win" onclick="openMatchModal('bbt-iw')">Iron Wing<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('bbt-pari')">PARIVISION<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('bbt-aur')">Aurora<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('bbt-flns')">Falcons<br>1 : 2</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td class="team-name">VG</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>4 - 8</td>
+                    <td class="match-cell loss" onclick="openMatchModal('vg-tl')">Liquid<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('vg-l1ga')">L1ga<br>2 : 1</td>
+                    <td class="match-cell win" onclick="openMatchModal('vg-gl')">GamerLegion<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('vg-ng')">Nigma<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('vg-lgd')">LGD<br>0 : 2</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td class="team-name">Xtreme</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>3 - 8</td>
+                    <td class="match-cell loss" onclick="openMatchModal('xtrm-ts')">Spirit<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('xtrm-gl')">GamerLegion<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('xtrm-l1ga')">L1ga<br>2 : 0</td>
+                    <td class="match-cell loss" onclick="openMatchModal('xtrm-lgd')">LGD<br>1 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('xtrm-resi')">Resilience<br>0 : 2</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td class="team-name">OG</td>
+                    <td>5</td>
+                    <td>1</td>
+                    <td>4</td>
+                    <td>2 - 9</td>
+                    <td class="match-cell loss" onclick="openMatchModal('og-bbt')">BBT<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('og-ng')">Nigma<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('og-resi')">Resilience<br>0 : 2</td>
+                    <td class="match-cell win" onclick="openMatchModal('og-l1ga')">L1ga<br>2 : 1</td>
+                    <td class="match-cell loss" onclick="openMatchModal('og-gl')">GamerLegion<br>0 : 2</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td class="team-name">L1ga</td>
+                    <td>4</td>
+                    <td>0</td>
+                    <td>4</td>
+                    <td>2 - 8</td>
+                    <td class="match-cell loss" onclick="openMatchModal('l1ga-yand')">Yandex<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('l1ga-vg')">VG<br>1 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('l1ga-xtrm')">Xtreme<br>0 : 2</td>
+                    <td class="match-cell loss" onclick="openMatchModal('l1ga-og')">OG<br>1 : 2</td>
+                    <td class="empty">—</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="legend">
+        <div class="legend-item">
+            <span class="legend-color win"></span>
+            <span>Победа</span>
+        </div>
+        <div class="legend-item">
+            <span class="legend-color loss"></span>
+            <span>Поражение</span>
+        </div>
+    </div>
+
+    <div class="location">
+        <a href="index.html" class="back-link">← Вернуться на главную</a>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО МАТЧА -->
+    <div id="match-modal" class="match-modal">
+        <div class="modal-overlay" onclick="closeMatchModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeMatchModal()">×</button>
+            
+            <div class="modal-header">
+                <h2 id="modal-match-title">PARIVISION vs Resilience</h2>
+                <div class="modal-score" id="modal-score">2 : 1</div>
+                <div class="modal-result" id="modal-result">ПОБЕДА</div>
+            </div>
+            
+            <div class="modal-video">
+                <div class="video-placeholder">
+                    <iframe 
+                        id="modal-video"
+                        src=""
+                        frameborder="0"
+                        allowfullscreen
+                        allow="autoplay; fullscreen"
+                    ></iframe>
+                </div>
+                <p class="video-hint">🎬 Хайлайты матча</p>
+            </div>
+            
+            <div class="modal-info">
+                <div class="info-block">
+                    <h3>📊 Статистика</h3>
+                    <ul>
+                        <li>⏱ Длительность: <span id="match-duration">--:--</span></li>
+                        <li> Патч: <span>7.41d</span></li>
+                        <li> Дата: <span id="match-date">20.08.2026</span></li>
+                    </ul>
+                </div>
+                
+                <div class="info-block">
+                    <h3>🔥 Ключевые моменты</h3>
+                    <ul>
+                        <li>⚔️ Первая кровь: <span id="first-blood">--:--</span></li>
+                        <li>🏰 Первая башня: <span id="first-tower">--:--</span></li>
+                        <li>🐉 Рошан: <span id="roshan">--:--</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ПОЛНАЯ БАЗА ДАННЫХ ВСЕХ МАТЧЕЙ
+        const matchDatabase = {
+            // PARIVISION матчи
+            'pari-resi': { title: 'PARIVISION vs Resilience', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=r-isu9nyiL4', duration: '42:15', date: '12.08.2026', firstBlood: '3:24', firstTower: '12:45', roshan: '28:10' },
+            'pari-flns': { title: 'PARIVISION vs Falcons', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=7OtZ7OpxPUM', duration: '47:30', date: '13.08.2026', firstBlood: '4:20', firstTower: '15:10', roshan: '31:00' },
+            'pari-bbt': { title: 'PARIVISION vs BETBOOM', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=hHkUQv03puY', duration: '35:40', date: '14.08.2026', firstBlood: '4:10', firstTower: '13:30', roshan: '24:00' },
+            'pari-ts': { title: 'PARIVISION vs Spirit', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=OspYwc4Yv8c', duration: '36:15', date: '15.08.2026', firstBlood: '4:30', firstTower: '13:50', roshan: '25:00' },
+            
+            // Nigma матчи
+            'nigma-iw': { title: 'Iron Wing vs Nigma', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=p9_hKONdEFg', duration: '33:10', date: '12.08.2026', firstBlood: '5:30', firstTower: '14:20', roshan: '26:40' },
+            'nigma-og': { title: 'Nigma vs OG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=mJxeHM6xCbI', duration: '29:45', date: '13.08.2026', firstBlood: '2:00', firstTower: '8:15', roshan: '20:00' },
+            'nigma-lgd': { title: 'Nigma vs LGD', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=EOYz2JxLtsY', duration: '36:20', date: '14.08.2026', firstBlood: '3:45', firstTower: '11:00', roshan: '23:30' },
+            'nigma-vg': { title: 'Nigma vs VG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=4FMk7uMwqOg', duration: '31:15', date: '15.08.2026', firstBlood: '2:30', firstTower: '9:45', roshan: '21:10' },
+            'nigma-ts': { title: 'Nigma vs Spirit', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=W96JfrKMkpw', duration: '37:50', date: '15.08.2026', firstBlood: '4:20', firstTower: '12:00', roshan: '25:45' },
+            
+            // Liquid матчи
+            'liquid-vg': { title: 'Liquid vs VG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=GRaNEOAgNiY', duration: '28:30', date: '12.08.2026', firstBlood: '1:50', firstTower: '7:30', roshan: '19:20' },
+            'liquid-yand': { title: 'Liquid vs Yandex', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=nUAwLoWuhJM', duration: '45:10', date: '13.08.2026', firstBlood: '3:15', firstTower: '13:40', roshan: '30:00' },
+            'liquid-ts': { title: 'Liquid vs Spirit', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=XSVrHl90UYM', duration: '48:25', date: '15.08.2026', firstBlood: '4:00', firstTower: '15:20', roshan: '32:10' },
+            'liquid-iw': { title: 'Iron Wing vs Liquid', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=i_Yz9qc1cZ0', duration: '43:15', date: '15.08.2026', firstBlood: '3:30', firstTower: '13:20', roshan: '28:40' },
+            'liquid-aur': { title: 'Liquid vs Aurora', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=_Xvw19cVK6M', duration: '46:00', date: '15.08.2026', firstBlood: '3:50', firstTower: '14:30', roshan: '30:20' },
+            
+            // Iron Wing матчи
+            'iw-ng': { title: 'Iron Wing vs Nigma', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=p9_hKONdEFg', duration: '33:10', date: '12.08.2026', firstBlood: '5:30', firstTower: '14:20', roshan: '26:40' },
+            'iw-bbt': { title: 'Iron Wing vs BETBOOM', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=KZuVzbfgCUM', duration: '44:30', date: '13.08.2026', firstBlood: '3:40', firstTower: '14:00', roshan: '29:15' },
+            'iw-flns': { title: 'Iron Wing vs Falcons', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=vsUjNN5QXRs', duration: '41:40', date: '14.08.2026', firstBlood: '3:00', firstTower: '12:20', roshan: '27:15' },
+            'iw-tl': { title: 'Iron Wing vs Liquid', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=i_Yz9qc1cZ0', duration: '43:15', date: '15.08.2026', firstBlood: '3:30', firstTower: '13:20', roshan: '28:40' },
+            'iw-yand': { title: 'Iron Wing vs Yandex', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=9kSZ24B_ckw', duration: '38:50', date: '15.08.2026', firstBlood: '2:10', firstTower: '10:40', roshan: '24:30' },
+            
+            // Aurora матчи
+            'aur-gl': { title: 'Aurora vs GamerLegion', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=YDyETUnMX_4', duration: '30:20', date: '12.08.2026', firstBlood: '2:00', firstTower: '8:30', roshan: '20:15' },
+            'aur-ts': { title: 'Aurora vs Spirit', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=1pjaYsYcZZU', duration: '32:45', date: '13.08.2026', firstBlood: '2:20', firstTower: '9:30', roshan: '22:10' },
+            'aur-yand': { title: 'Aurora vs Yandex', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=xZz8Tup8pgA', duration: '42:40', date: '15.08.2026', firstBlood: '3:20', firstTower: '12:40', roshan: '27:50' },
+            'aur-bbt': { title: 'Aurora vs BETBOOM', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=ofSyXaewUFE', duration: '33:30', date: '15.08.2026', firstBlood: '2:40', firstTower: '9:20', roshan: '21:00' },
+            'aur-tl': { title: 'Aurora vs Liquid', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=_Xvw19cVK6M', duration: '46:00', date: '15.08.2026', firstBlood: '3:50', firstTower: '14:30', roshan: '30:20' },
+            
+            // Falcons матчи
+            'falc-lgd': { title: 'Falcons vs LGD', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=hs6PZBgPNG4', duration: '44:20', date: '12.08.2026', firstBlood: '3:10', firstTower: '13:00', roshan: '28:50' },
+            'falc-pari': { title: 'Falcons vs PARIVISION', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=7OtZ7OpxPUM', duration: '47:30', date: '13.08.2026', firstBlood: '4:20', firstTower: '15:10', roshan: '31:00' },
+            'falc-iw': { title: 'Falcons vs Iron Wing', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=vsUjNN5QXRs', duration: '41:40', date: '14.08.2026', firstBlood: '3:00', firstTower: '12:20', roshan: '27:15' },
+            'falc-gl': { title: 'Falcons vs GamerLegion', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=HdXgVXDKHg8', duration: '39:15', date: '15.08.2026', firstBlood: '2:45', firstTower: '11:30', roshan: '25:40' },
+            'falc-bbt': { title: 'Falcons vs BETBOOM', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=r44PPaAEq2E', duration: '40:50', date: '15.08.2026', firstBlood: '3:15', firstTower: '12:00', roshan: '26:30' },
+            
+            // LGD матчи
+            'lgd-flns': { title: 'LGD vs Falcons', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=hs6PZBgPNG4', duration: '44:20', date: '12.08.2026', firstBlood: '3:10', firstTower: '13:00', roshan: '28:50' },
+            'lgd-resi': { title: 'LGD vs Resilience', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=L5IEHBJJtzg', duration: '41:10', date: '13.08.2026', firstBlood: '2:50', firstTower: '11:20', roshan: '26:00' },
+            'lgd-ng': { title: 'LGD vs Nigma', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=EOYz2JxLtsY', duration: '36:20', date: '14.08.2026', firstBlood: '3:45', firstTower: '11:00', roshan: '23:30' },
+            'lgd-xtrm': { title: 'LGD vs Xtreme', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=hr7uA7Y4S8g', duration: '38:25', date: '15.08.2026', firstBlood: '2:30', firstTower: '10:40', roshan: '23:15' },
+            'lgd-vg': { title: 'LGD vs VG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=hD4Y7nZrLWw', duration: '31:50', date: '15.08.2026', firstBlood: '2:10', firstTower: '9:00', roshan: '21:30' },
+            
+            // Spirit матчи
+            'spirit-xtrm': { title: 'Spirit vs Xtreme', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=C8w0b1qS3xc', duration: '29:30', date: '12.08.2026', firstBlood: '1:40', firstTower: '7:50', roshan: '19:00' },
+            'spirit-aur': { title: 'Spirit vs Aurora', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=1pjaYsYcZZU', duration: '32:45', date: '13.08.2026', firstBlood: '2:20', firstTower: '9:30', roshan: '22:10' },
+            'spirit-tl': { title: 'Spirit vs Liquid', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=XSVrHl90UYM', duration: '48:25', date: '15.08.2026', firstBlood: '4:00', firstTower: '15:20', roshan: '32:10' },
+            'spirit-pari': { title: 'Spirit vs PARIVISION', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=OspYwc4Yv8c', duration: '36:15', date: '15.08.2026', firstBlood: '4:30', firstTower: '13:50', roshan: '25:00' },
+            'spirit-ng': { title: 'Spirit vs Nigma', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=W96JfrKMkpw', duration: '37:50', date: '15.08.2026', firstBlood: '4:20', firstTower: '12:00', roshan: '25:45' },
+            
+            // Resilience матчи
+            'resi-pari': { title: 'Resilience vs PARIVISION', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=r-isu9nyiL4', duration: '42:15', date: '12.08.2026', firstBlood: '3:24', firstTower: '12:45', roshan: '28:10' },
+            'resi-lgd': { title: 'Resilience vs LGD', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=L5IEHBJJtzg', duration: '41:10', date: '13.08.2026', firstBlood: '2:50', firstTower: '11:20', roshan: '26:00' },
+            'resi-og': { title: 'Resilience vs OG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=imkBwATV22o', duration: '30:40', date: '14.08.2026', firstBlood: '2:10', firstTower: '8:50', roshan: '20:30' },
+            'resi-yand': { title: 'Resilience vs Yandex', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=bKFKiBDNpdI', duration: '43:50', date: '15.08.2026', firstBlood: '3:35', firstTower: '13:30', roshan: '28:20' },
+            'resi-xtrm': { title: 'Resilience vs Xtreme', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=8NWhnB2hCBc', duration: '33:20', date: '15.08.2026', firstBlood: '2:30', firstTower: '9:40', roshan: '22:00' },
+            
+            // GamerLegion матчи
+            'gl-aur': { title: 'GamerLegion vs Aurora', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=YDyETUnMX_4', duration: '30:20', date: '12.08.2026', firstBlood: '2:00', firstTower: '8:30', roshan: '20:15' },
+            'gl-xtrm': { title: 'GamerLegion vs Xtreme', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=XgPp2wvXB1s', duration: '33:45', date: '13.08.2026', firstBlood: '3:40', firstTower: '12:30', roshan: '22:50' },
+            'gl-vg': { title: 'GamerLegion vs VG', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=mixqvwYUMT4', duration: '41:30', date: '14.08.2026', firstBlood: '3:10', firstTower: '12:00', roshan: '26:30' },
+            'gl-flns': { title: 'GamerLegion vs Falcons', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=HdXgVXDKHg8', duration: '39:15', date: '15.08.2026', firstBlood: '2:45', firstTower: '11:30', roshan: '25:40' },
+            'gl-og': { title: 'GamerLegion vs OG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=vqzdNRsLxHs', duration: '31:10', date: '15.08.2026', firstBlood: '3:20', firstTower: '11:40', roshan: '21:50' },
+            
+            // Yandex матчи
+            'yand-l1ga': { title: 'Yandex vs L1ga', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=x158vtVqW_Y', duration: '27:30', date: '12.08.2026', firstBlood: '1:30', firstTower: '7:00', roshan: '17:45' },
+            'yand-tl': { title: 'Yandex vs Liquid', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=eLEYJYjK62E', duration: '44:15', date: '14.08.2026', firstBlood: '3:45', firstTower: '13:50', roshan: '29:00' },
+            'yand-aur': { title: 'Yandex vs Aurora', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=xZz8Tup8pgA', duration: '42:40', date: '15.08.2026', firstBlood: '3:20', firstTower: '12:40', roshan: '27:50' },
+            'yand-resi': { title: 'Yandex vs Resilience', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=bKFKiBDNpdI', duration: '43:50', date: '15.08.2026', firstBlood: '3:35', firstTower: '13:30', roshan: '28:20' },
+            'yand-iw': { title: 'Yandex vs Iron Wing', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=9kSZ24B_ckw', duration: '38:50', date: '15.08.2026', firstBlood: '2:10', firstTower: '10:40', roshan: '24:30' },
+            
+            // BETBOOM матчи
+            'bbt-og': { title: 'BETBOOM vs OG', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=xVQerMYjPJs', duration: '29:15', date: '12.08.2026', firstBlood: '2:00', firstTower: '8:20', roshan: '19:40' },
+            'bbt-iw': { title: 'BETBOOM vs Iron Wing', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=KZuVzbfgCUM', duration: '44:30', date: '13.08.2026', firstBlood: '3:40', firstTower: '14:00', roshan: '29:15' },
+            'bbt-pari': { title: 'BETBOOM vs PARIVISION', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=hHkUQv03puY', duration: '35:40', date: '14.08.2026', firstBlood: '4:10', firstTower: '13:30', roshan: '24:00' },
+            'bbt-aur': { title: 'BETBOOM vs Aurora', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=ofSyXaewUFE', duration: '33:30', date: '15.08.2026', firstBlood: '2:40', firstTower: '9:20', roshan: '21:00' },
+            'bbt-flns': { title: 'BETBOOM vs Falcons', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=r44PPaAEq2E', duration: '40:50', date: '15.08.2026', firstBlood: '3:15', firstTower: '12:00', roshan: '26:30' },
+            
+            // VG матчи
+            'vg-tl': { title: 'VG vs Liquid', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=GRaNEOAgNiY', duration: '28:30', date: '12.08.2026', firstBlood: '1:50', firstTower: '7:30', roshan: '19:20' },
+            'vg-l1ga': { title: 'VG vs L1ga', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=2uPYm74QQdU', duration: '38:40', date: '13.08.2026', firstBlood: '2:50', firstTower: '10:30', roshan: '24:20' },
+            'vg-gl': { title: 'VG vs GamerLegion', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=mixqvwYUMT4', duration: '41:30', date: '14.08.2026', firstBlood: '3:10', firstTower: '12:00', roshan: '26:30' },
+            'vg-ng': { title: 'VG vs Nigma', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=4FMk7uMwqOg', duration: '31:15', date: '15.08.2026', firstBlood: '2:30', firstTower: '9:45', roshan: '21:10' },
+            'vg-lgd': { title: 'VG vs LGD', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=hD4Y7nZrLWw', duration: '31:50', date: '15.08.2026', firstBlood: '2:10', firstTower: '9:00', roshan: '21:30' },
+            
+            // Xtreme матчи
+            'xtrm-ts': { title: 'Xtreme vs Spirit', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=C8w0b1qS3xc', duration: '29:30', date: '12.08.2026', firstBlood: '1:40', firstTower: '7:50', roshan: '19:00' },
+            'xtrm-gl': { title: 'Xtreme vs GamerLegion', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=XgPp2wvXB1s', duration: '33:45', date: '13.08.2026', firstBlood: '3:40', firstTower: '12:30', roshan: '22:50' },
+            'xtrm-l1ga': { title: 'Xtreme vs L1ga', score: '2 : 0', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=8o-CD3OiHVA', duration: '28:10', date: '14.08.2026', firstBlood: '1:50', firstTower: '7:30', roshan: '18:20' },
+            'xtrm-lgd': { title: 'Xtreme vs LGD', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=hr7uA7Y4S8g', duration: '38:25', date: '15.08.2026', firstBlood: '2:30', firstTower: '10:40', roshan: '23:15' },
+            'xtrm-resi': { title: 'Xtreme vs Resilience', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=8NWhnB2hCBc', duration: '33:20', date: '15.08.2026', firstBlood: '2:30', firstTower: '9:40', roshan: '22:00' },
+            
+            // OG матчи
+            'og-bbt': { title: 'OG vs BETBOOM', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=xVQerMYjPJs', duration: '29:15', date: '12.08.2026', firstBlood: '2:00', firstTower: '8:20', roshan: '19:40' },
+            'og-ng': { title: 'OG vs Nigma', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=mJxeHM6xCbI', duration: '29:45', date: '13.08.2026', firstBlood: '2:00', firstTower: '8:15', roshan: '20:00' },
+            'og-resi': { title: 'OG vs Resilience', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=imkBwATV22o', duration: '30:40', date: '14.08.2026', firstBlood: '2:10', firstTower: '8:50', roshan: '20:30' },
+            'og-l1ga': { title: 'OG vs L1ga', score: '2 : 1', result: 'win', videoUrl: 'https://www.youtube.com/watch?v=UdGuBYWEgTM', duration: '39:15', date: '15.08.2026', firstBlood: '2:40', firstTower: '10:50', roshan: '25:00' },
+            'og-gl': { title: 'OG vs GamerLegion', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=vqzdNRsLxHs', duration: '31:10', date: '15.08.2026', firstBlood: '3:20', firstTower: '11:40', roshan: '21:50' },
+            
+            // L1ga матчи
+            'l1ga-yand': { title: 'L1ga vs Yandex', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=x158vtVqW_Y', duration: '27:30', date: '12.08.2026', firstBlood: '1:30', firstTower: '7:00', roshan: '17:45' },
+            'l1ga-vg': { title: 'L1ga vs VG', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=2uPYm74QQdU', duration: '38:40', date: '13.08.2026', firstBlood: '2:50', firstTower: '10:30', roshan: '24:20' },
+            'l1ga-xtrm': { title: 'L1ga vs Xtreme', score: '0 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=8o-CD3OiHVA', duration: '28:10', date: '14.08.2026', firstBlood: '1:50', firstTower: '7:30', roshan: '18:20' },
+            'l1ga-og': { title: 'L1ga vs OG', score: '1 : 2', result: 'loss', videoUrl: 'https://www.youtube.com/watch?v=UdGuBYWEgTM', duration: '39:15', date: '15.08.2026', firstBlood: '2:40', firstTower: '10:50', roshan: '25:00' }
+        };
+
+        function openMatchModal(matchId) {
+            const modal = document.getElementById('match-modal');
+            const matchData = matchDatabase[matchId];
+
+            if (!matchData) {
+                alert('Данные матча не найдены');
+                return;
+            }
+
+            document.getElementById('modal-match-title').textContent = matchData.title;
+            document.getElementById('modal-score').textContent = matchData.score;
+            
+            const resultElement = document.getElementById('modal-result');
+            resultElement.textContent = matchData.result === 'win' ? 'ПОБЕДА' : 'ПОРАЖЕНИЕ';
+            resultElement.className = 'modal-result ' + (matchData.result === 'win' ? 'result-win' : 'result-loss');
+            
+            document.getElementById('match-duration').textContent = matchData.duration;
+            document.getElementById('match-date').textContent = matchData.date;
+            document.getElementById('first-blood').textContent = matchData.firstBlood;
+            document.getElementById('first-tower').textContent = matchData.firstTower;
+            document.getElementById('roshan').textContent = matchData.roshan;
+            
+            const videoFrame = document.getElementById('modal-video');
+            if (matchData.videoUrl) {
+                const videoId = extractYouTubeID(matchData.videoUrl);
+                if (videoId) {
+                    videoFrame.src = `https://www.youtube.com/embed/${videoId}?autoplay=0`;
+                }
+            } else {
+                videoFrame.src = '';
+            }
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMatchModal() {
+            const modal = document.getElementById('match-modal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            document.getElementById('modal-video').src = '';
+        }
+
+        function extractYouTubeID(url) {
+            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
+            const match = url.match(regExp);
+            return (match && match[2].length === 11) ? match[2] : null;
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeMatchModal();
+            }
+        });
+    </script>
+
+</body>
+</html>
